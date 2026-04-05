@@ -218,7 +218,7 @@
                     (decodedText) => {
                         console.log("Found QR:", decodedText);
                         if (decodedText.trim() ===
-                            "https://smart-trike-main-1f8me9.free.laravel.cloud/queue/check-in") {
+                            "https://smart-trike-main-77rhdc.free.laravel.cloud/queue/check-in") {
                             html5QrCode.stop().then(() => {
                                 checkinForm.submit();
                             });
